@@ -60,7 +60,7 @@ nota_destaque = (pd.to_numeric(df['Score_Desempenho'] >= 7.0)) & (pd.to_numeric(
 df['Status_Membro'] = np.where(nota_destaque, 'Em Destaque', 'Padrão')
 
 df['Avaliacao_Tecnica'] = df['Avaliacao_Tecnica'].astype(str).str.replace(".", ",", regex=False)
-df['Avaliacao_Comportamental'] = df['Avaliacao_Comportamental'].astype(str).str.replace(".", ","regex=False)
+df['Avaliacao_Comportamental'] = df['Avaliacao_Comportamental'].astype(str).str.replace(".", ",", regex=False)
 
 arquivo_tratado = 'Base_Tratada_Desempenho.xlsx'
 
